@@ -219,6 +219,16 @@ theorem no_real_solutions_x2_y2_4 (x y : ℝ) :
   sorry
 ```
 
+```rocq
+From Stdlib Require Import Reals.
+Open Scope R_scope.
+
+Theorem no_real_solutions_x2_y2_4 (x y : R) :
+    x ^ 2 + y ^ 2 + 4 <> 2 * sqrt (x ^ 2 * y + x * y ^ 2 + x + y).
+Proof.
+Admitted.
+```
+
 ## 12. Prove that there are infinitely many triples of positive integers ($x$, $y$, $z$) such that $\frac{z^2}{x + y} + z = \frac{x^2 + 1}{y} + \frac{y^2 + 1}{x}$
 
 ```lean4
