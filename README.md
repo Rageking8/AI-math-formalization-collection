@@ -150,6 +150,18 @@ theorem digit_sum_pow_le (n x : ℕ) (hn : 0 < n) (hx : 0 < x) :
   sorry
 ```
 
+```rocq
+From Stdlib Require Import Arith.
+
+Definition digit_sum n :=
+  Nat.iter n (fun f m => m mod 10 + f (m / 10)) (fun _ => 0) n.
+
+Theorem digit_sum_pow_le (n x : nat) (hn : 0 < n) (hx : 0 < x) :
+    digit_sum (n ^ x) <= (digit_sum n) ^ x.
+Proof.
+Admitted.
+```
+
 ## 8. Prove that there are no positive integers $x$ and $y$ such that $x^2 + 2x \mid y^2 + 1$
 
 ```lean4
