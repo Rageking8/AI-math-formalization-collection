@@ -299,7 +299,7 @@ theorem exists_polynomial_with_k_digit_sum_solutions (k : ℕ) :
   sorry
 ```
 
-## 17. Let $\\{x\\}$ be the fractional part of $x$. Prove that the number of real solutions $x$ to the equation $\\{x\\}(1026002 - x - \lfloor x \rfloor^2) = 1$ is exactly 2026
+## 17. Let $`\{x\}`$ be the fractional part of $x$. Prove that the number of real solutions $x$ to the equation $`\{x\}(1026002 - x - \lfloor x \rfloor^2) = 1`$ is exactly 2026
 
 ```lean4
 import Mathlib
@@ -343,7 +343,7 @@ theorem digit_sum_polynomial_le (P : Polynomial ℕ) (n : ℕ) (hn : 0 < n) :
   sorry
 ```
 
-## 21. Let $\\{x\\}$ be the fractional part of $x$. Prove that for all positive integers $n$, $\displaystyle\int_{0}^{n} x \cdot \left\\{\frac{n}{x}\right\\} \cdot \left\lceil\frac{n}{x}\right\rceil \\, dx = \frac{n^2}{2}$
+## 21. Let $`\{x\}`$ be the fractional part of $x$. Prove that for all positive integers $n$, $`\displaystyle\int_{0}^{n} x \cdot \left\{\frac{n}{x}\right\} \cdot \left\lceil\frac{n}{x}\right\rceil \, dx = \frac{n^2}{2}`$
 
 ```lean4
 import Mathlib
@@ -596,7 +596,7 @@ theorem pos_reals_pow_eq_one (x y : ℝ) (hx : 0 < x) (hy : 0 < y) :
   sorry
 ```
 
-## 45. Let $S(n)$ be the base-10 digit sum of $n$. Prove that $\displaystyle\int_{1}^{\infty} \frac{S(\lfloor x^2 \rfloor)}{x^5} \\, dx = \frac{5\pi^2}{132}$
+## 45. Let $S(n)$ be the base-10 digit sum of $n$. Prove that $`\displaystyle\int_{1}^{\infty} \frac{S(\lfloor x^2 \rfloor)}{x^5} \, dx = \frac{5\pi^2}{132}`$
 
 ```lean4
 import Mathlib
@@ -782,7 +782,7 @@ theorem factorial_inequality (n : ℕ) (hn : 0 < n) :
   sorry
 ```
 
-## 61. Let $\\{x\\}$ be the fractional part of $x$. Prove that there are exactly $2$ non-zero real solutions to $\left\\{x\left\\{\frac{1}{x}\left\\{x\left\\{\frac{2}{x}\right\\}\right\\}\right\\}\right\\} + x^3 = 0$
+## 61. Let $`\{x\}`$ be the fractional part of $x$. Prove that there are exactly $2$ non-zero real solutions to $`\left\{x\left\{\frac{1}{x}\left\{x\left\{\frac{2}{x}\right\}\right\}\right\}\right\} + x^3 = 0`$
 
 ```lean4
 import Mathlib
@@ -894,7 +894,7 @@ theorem no_int_sol_prime_factor_gcd :
   sorry
 ```
 
-## 70. Prove that $\displaystyle\int_{0}^{\pi} x \cdot sgn(\sin(3x)) \cdot sgn(\sin(11x^2)) \\, dx = \frac{5 \pi^2}{6} - \frac{29 \pi}{11}$
+## 70. Prove that $`\displaystyle\int_{0}^{\pi} x \cdot sgn(\sin(3x)) \cdot sgn(\sin(11x^2)) \, dx = \frac{5 \pi^2}{6} - \frac{29 \pi}{11}`$
 
 ```lean4
 import Mathlib
@@ -1057,7 +1057,7 @@ theorem is_least_pos_int_odd_even_digit_count_eq_1059 :
   sorry
 ```
 
-## 82. Let $\\{x\\}$ be the fractional part of $x$. Prove that $\displaystyle\prod_{n = 1}^{\infty} \frac{1 + 2\cos\left(\pi\left\\{\frac{25}{2 \cdot 3^n} - \left\\{\frac{16}{2 \cdot 3^n}\right\\}\right\\}\right)}{3} = \frac{2 \sqrt 2}{9 \pi}$
+## 82. Let $`\{x\}`$ be the fractional part of $x$. Prove that $`\displaystyle\prod_{n = 1}^{\infty} \frac{1 + 2\cos\left(\pi\left\{\frac{25}{2 \cdot 3^n} - \left\{\frac{16}{2 \cdot 3^n}\right\}\right\}\right)}{3} = \frac{2 \sqrt 2}{9 \pi}`$
 
 ```lean4
 import Mathlib
@@ -1083,7 +1083,7 @@ theorem six_digit_triangular_digit_sum (a b : ℕ)
   sorry
 ```
 
-## 84. Let $\\{x\\}$ be the fractional part of $x$. Prove that the only real solution that satisfies both $\lceil 3 \lfloor x \rfloor y^2 \rceil + \lfloor y \lfloor x^4 \rfloor \rfloor^2 = 5$ and $\\{x\\} - 3y^2 = 5k + 1$ for some integer $k$, is $x = 1$ and $y = \frac{2}{\sqrt{3}}$
+## 84. Let $`\{x\}`$ be the fractional part of $x$. Prove that the only real solution that satisfies both $\lceil 3 \lfloor x \rfloor y^2 \rceil + \lfloor y \lfloor x^4 \rfloor \rfloor^2 = 5$ and $`\{x\} - 3y^2 = 5k + 1`$ for some integer $k$, is $x = 1$ and $y = \frac{2}{\sqrt{3}}$
 
 ```lean4
 import Mathlib
@@ -1142,7 +1142,7 @@ theorem double_infinite_sum_sgn_factorial_eq :
   sorry
 ```
 
-## 88. Prove that $\\{ \\; x \in ℤ^+ \mid \exists y, z \in ℤ^+, \\; x^2 + y^2 + 6 = xyz \\; \\} = \\{ \\; x \in ℤ^+ \mid \exists k \in ℤ, \\; 15x^2 - 6 = k^2 \\; \\}$
+## 88. Prove that $`\{ \; x \in ℤ^+ \mid \exists y, z \in ℤ^+, \; x^2 + y^2 + 6 = xyz \; \} = \{ \; x \in ℤ^+ \mid \exists k \in ℤ, \; 15x^2 - 6 = k^2 \; \}`$
 
 ```lean4
 import Mathlib
@@ -1153,7 +1153,7 @@ theorem diophantine_set_eq :
   sorry
 ```
 
-## 89. Let $\star$ be a binary operator chosen from $\\{ +, -, \times, \div \\}$. Prove that there are exactly $8$ quintuples $(\star_a, \star_b, \star_c, \star_d, \star_e)$ such that for all real numbers $x > 1$, $\left(\frac{x^3 \star_a 1}{x \star_b 1}\right) \star_c (x \star_b 1) = x \star_d (x \star_e 1)$
+## 89. Let $\star$ be a binary operator chosen from $`\{ +, -, \times, \div \}`$. Prove that there are exactly $8$ quintuples $(\star_a, \star_b, \star_c, \star_d, \star_e)$ such that for all real numbers $x > 1$, $\left(\frac{x^3 \star_a 1}{x \star_b 1}\right) \star_c (x \star_b 1) = x \star_d (x \star_e 1)$
 
 ```lean4
 import Mathlib
@@ -1201,7 +1201,7 @@ theorem tight_upper_bound_concat_div_prod (n : ℕ) (hn : 0 < n) :
   sorry
 ```
 
-## 92. Prove that for every positive integer $n$, there exists a positive integer $x \gt 1$ such that $n^{x + 1} + n \\, \mid \\, ^{x}n + n$
+## 92. Prove that for every positive integer $n$, there exists a positive integer $x \gt 1$ such that $`n^{x + 1} + n \, \mid \, ^{x}n + n`$
 
 ```lean4
 import Mathlib
