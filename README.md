@@ -254,7 +254,7 @@ theorem infinite_solutions_z2_x_y_z :
   sorry
 ```
 
-## 13. Prove that the only positive real number solutions to $x^\left\lceil x \right\rceil = \left\lceil x \right\rceil^\left\lfloor x \right\rfloor + 1$ are $\sqrt{3}$ and $\sqrt[3]{10}$
+## 13. Prove that the only positive real number solutions to $x^{\lceil x \rceil} = {\lceil x \rceil}^{\lfloor x \rfloor} + 1$ are $\sqrt{3}$ and $\sqrt[3]{10}$
 
 ```lean4
 import Mathlib
