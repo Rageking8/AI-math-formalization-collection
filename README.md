@@ -855,7 +855,7 @@ theorem rpow_sub_mul_log_sub_le_div_add_rpow (x y : ℝ)
   sorry
 ```
 
-## 67. Prove that the last five digits of $^{951}7$ is $72343$
+## 67. Prove that the last five digits of ${^{951}7}$ is $72343$
 
 ```lean4
 import Mathlib
@@ -932,7 +932,7 @@ theorem repdigit_unique_sol_n_one (n : ℕ) (hn : 0 < n) :
   sorry
 ```
 
-## 73. Prove that for any positive integer $n$, the base-10 representation of $\displaystyle\prod_{k = 1}^{n} (^{k}10 - 1)$ does not contain the digit $2$
+## 73. Prove that for any positive integer $n$, the base-10 representation of $\displaystyle\prod_{k = 1}^{n} ({^{k}10} - 1)$ does not contain the digit $2$
 
 ```lean4
 import Mathlib
@@ -1201,7 +1201,7 @@ theorem tight_upper_bound_concat_div_prod (n : ℕ) (hn : 0 < n) :
   sorry
 ```
 
-## 92. Prove that for every positive integer $n$, there exists a positive integer $x \gt 1$ such that $`n^{x + 1} + n \, \mid \, ^{x}n + n`$
+## 92. Prove that for every positive integer $n$, there exists a positive integer $x \gt 1$ such that $n^{x + 1} + n \mid {^{x}n} + n$
 
 ```lean4
 import Mathlib
