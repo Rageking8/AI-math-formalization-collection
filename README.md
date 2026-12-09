@@ -1229,3 +1229,18 @@ theorem tight_lower_bound_complex_ratio :
       (∃ a b : ℂ, preconditions a b ∧ ‖a + b‖ ^ 2 / ‖a - b‖ ^ 2 = bound) := by
   sorry
 ```
+
+## 94. Let $S(n)$ be the base-10 digit sum of $n$, and let $a$ and $b$ be primes such that $a \not\equiv 9 \pmod{10}$. Prove that $S({^{b}a} + 1) \ge 5$
+
+```lean4
+import Mathlib
+
+def tetrate (a : ℕ) : ℕ → ℕ
+  | 0 => 1
+  | n + 1 => a ^ (tetrate a n)
+
+theorem digit_sum_tetrate_add_one_ge_five (a b : ℕ)
+    (ha : Nat.Prime a) (hb : Nat.Prime b) (ha9 : a % 10 ≠ 9) :
+      (Nat.digits 10 (tetrate a b + 1)).sum ≥ 5 := by
+  sorry
+```
