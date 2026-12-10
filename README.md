@@ -264,6 +264,17 @@ theorem ceil_floor_eq_solutions (x : ℝ) (hx : 0 < x) :
   sorry
 ```
 
+```rocq
+From Stdlib Require Import Reals.
+Open Scope R_scope.
+
+Theorem ceil_floor_eq_solutions (x : R) (hx : 0 < x) :
+    powerRZ x (Zceil x) = powerRZ (IZR (Zceil x)) (Zfloor x) + 1 <->
+      x = sqrt 3 \/ x = Rpower 10 (/ 3).
+Proof.
+Admitted.
+```
+
 ## 14. Prove that if $x$ and $y$ are positive rational numbers such that $x^2 + y^2 + 1 = 3xy$, then $\sqrt{x + y}$ is irrational
 
 ```lean4
