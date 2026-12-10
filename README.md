@@ -1255,3 +1255,19 @@ theorem digit_sum_tetrate_add_one_ge_five (a b : ℕ)
       (Nat.digits 10 (tetrate a b + 1)).sum ≥ 5 := by
   sorry
 ```
+
+## 95. Let $a$, $b$, $c$ be positive integers with $a + b + c \gt 4$. Prove that there exists a function $f \colon ℤ \to ℤ$ such that $f^{3}(n) = {^{\lvert n \rvert + a}b} + c - 4$ for all $n \in ℤ$
+
+```lean4
+import Mathlib
+
+def tetrate (a : ℕ) : ℕ → ℕ
+  | 0 => 1
+  | n + 1 => a ^ (tetrate a n)
+
+theorem exists_f_iter_three_eq_tetrate (a b c : ℕ)
+    (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (h : a + b + c > 4) :
+      ∃ f : ℤ → ℤ, ∀ n : ℤ, f^[3] n =
+      (tetrate b (n.natAbs + a) : ℤ) + (c : ℤ) - 4 := by
+  sorry
+```
