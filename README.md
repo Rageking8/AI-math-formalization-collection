@@ -1271,3 +1271,16 @@ theorem exists_f_iter_three_eq_tetrate (a b c : ℕ)
       (tetrate b (n.natAbs + a) : ℤ) + (c : ℤ) - 4 := by
   sorry
 ```
+
+## 96. Prove that for every positive integer $n$, there exists a non-zero polynomial $P \in ℝ[x]$ such that $7P(x) = x^n \cdot P\left(1 - \frac{2}{x}\right) + 3$ for all non-zero real numbers $x$
+
+```lean4
+import Mathlib
+
+open Polynomial
+
+theorem exists_poly_pos_int_n_pow_equation (n : ℕ) (hn : 0 < n) :
+    ∃ P : ℝ[X], P ≠ 0 ∧ ∀ x : ℝ, x ≠ 0 → 7 * eval x P =
+      x ^ n * eval (1 - 2 / x) P + 3 := by
+  sorry
+```
