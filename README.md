@@ -1301,13 +1301,13 @@ theorem exists_curve_a_b_c_avoiding_circle_iff (r : ℝ) (hr : 0 < r) :
   sorry
 ```
 
-## 98. Prove that if $n$ is a positive integer and $x$ is a positive real number such that $x^{x^{3n - 1}} = (2n)^{x - 7}$, then $x$ is irrational
+## 98. Prove that if $n$ is a positive integer and $x$ is a positive real number such that $x^{x^{3n - 1}} = (2n)^{7 - x}$, then $x$ is irrational
 
 ```lean4
 import Mathlib
 
-theorem irrational_of_x_pow_x_pow_3n_1_eq_2n_pow_x_7 (n : ℕ)
+theorem irrational_of_x_pow_x_pow_3n_1_eq_2n_pow_7_x (n : ℕ)
     (hn : 0 < n) (x : ℝ) (hx : 0 < x) (h : x ^ (x ^ (3 * n - 1)) =
-      (2 * (n : ℝ)) ^ (x - 7)) : Irrational x := by
+      (2 * (n : ℝ)) ^ (7 - x)) : Irrational x := by
   sorry
 ```
