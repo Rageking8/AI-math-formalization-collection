@@ -1284,3 +1284,19 @@ theorem exists_poly_pos_int_n_pow_equation (n : ℕ) (hn : 0 < n) :
       x ^ n * eval (1 - 2 / x) P + 3 := by
   sorry
 ```
+
+## 97. Let $r$ be a positive real number. Prove that there exist positive integers $a$, $b$, $c$ such that the curve $x = \frac{y^a - b}{c}$ passes through the points $(-5, -1)$ and $(0, 4)$ and does not intersect the circle $(x - 2)^2 + y^2 = r^2$ if and only if $r \lt \frac{\sqrt{79}}{2}$
+
+```lean4
+import Mathlib
+
+def curve (a b c : ℕ) : Set (ℝ × ℝ) :=
+  { p | p.1 = (p.2 ^ a - (b : ℝ)) / (c : ℝ) }
+
+theorem exists_curve_a_b_c_avoiding_circle_iff (r : ℝ) (hr : 0 < r) :
+    (∃ a b c : ℕ, 0 < a ∧ 0 < b ∧ 0 < c ∧ (-5, -1) ∈ curve a b c ∧
+      (0, 4) ∈ curve a b c ∧ curve a b c ∩
+      { p | (p.1 - 2) ^ 2 + p.2 ^ 2 = r ^ 2 } = ∅) ↔
+      r < Real.sqrt 79 / 2 := by
+  sorry
+```
