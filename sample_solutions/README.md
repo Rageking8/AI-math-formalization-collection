@@ -14,6 +14,23 @@ All sample solutions are tested right before being added to the collection (i.e.
 
 Some of the sample solutions come with the exact version used to check the proof.
 
+### Rocq
+
+This is the Python script used to extract the Rocq version string:
+
+```python
+import subprocess
+
+library_path = subprocess.run(
+    ["rocq", "-where"], capture_output=True, text=True
+).stdout
+
+platform_version = library_path.split("/")[1]
+print(platform_version, flush=True)
+
+subprocess.run(["rocq", "-v"])
+```
+
 ## Prompt structure
 
 ### First prompt
