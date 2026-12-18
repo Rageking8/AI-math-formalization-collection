@@ -10,6 +10,10 @@ Only successful attempts are included in the collection, meaning multiple sessio
 
 All sample solutions are tested right before being added to the collection (i.e. each solution is valid at the time of its commit). If breaking changes were introduced in Lean/Rocq, the solutions might rot and no longer compile.
 
+## Version
+
+Some of the sample solutions come with the exact version used to check the proof.
+
 ## Prompt structure
 
 ### First prompt
