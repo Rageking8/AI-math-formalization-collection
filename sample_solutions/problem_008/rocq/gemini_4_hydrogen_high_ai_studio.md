@@ -9,6 +9,14 @@ Turn count: `7`
 
 This solution uses `vm_compute`.
 
+## Version
+
+```txt
+Rocq-Platform~9.1~2026.01
+The Rocq Prover, version 9.1.0
+compiled with OCaml 4.14.2
+```
+
 ## Solution
 
 ```rocq

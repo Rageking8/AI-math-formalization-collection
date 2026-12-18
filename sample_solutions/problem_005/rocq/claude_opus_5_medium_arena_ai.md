@@ -5,6 +5,14 @@ Date: `9 November 2026`\
 Line count: `45`\
 Turn count: `1`
 
+## Version
+
+```txt
+Rocq-Platform~9.1~2026.01
+The Rocq Prover, version 9.1.0
+compiled with OCaml 4.14.2
+```
+
 ## Solution
 
 ```rocq
