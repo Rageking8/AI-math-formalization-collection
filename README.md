@@ -286,6 +286,17 @@ theorem sqrt_x_add_y_irrational (x y : ℚ) (hx : 0 < x) (hy : 0 < y)
   sorry
 ```
 
+```rocq
+From Stdlib Require Import Reals Qreals.
+Open Scope Q_scope.
+
+Theorem sqrt_x_add_y_irrational (x y : Q) (hx : 0 < x)
+    (hy : 0 < y) (h : x ^ 2 + y ^ 2 + 1 == 3 * x * y) :
+      ~ exists q : Q, Q2R q = sqrt (Q2R (x + y)).
+Proof.
+Admitted.
+```
+
 ## 15. Prove that the only real number solution to $\frac{x \pm y}{x \mp y} = (x \mp y)(2 - x \mp y)$ is $x = 1$ and $y = 0$
 
 ```lean4
