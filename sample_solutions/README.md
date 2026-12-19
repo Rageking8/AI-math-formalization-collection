@@ -14,6 +14,30 @@ All sample solutions are tested right before being added to the collection (i.e.
 
 Some of the sample solutions come with the exact version used to check the proof.
 
+### Lean
+
+This is the Lean script used to extract and format the Lean version string:
+
+```lean4
+import Lean
+
+#eval show Lean.Meta.MetaM Unit from do
+  let manifest ← IO.FS.readFile "lake-manifest.json"
+  let json := (Lean.Json.parse manifest).toOption.get!
+  let pkgs := (json.getObjValAs? (Array Lean.Json) "packages").toOption.get!
+  let isMathlib (p : Lean.Json) :=
+    (p.getObjValAs? String "name").toOption == some "mathlib"
+  let pkg := (pkgs.find? isMathlib).get!
+  let get (k : String) := (pkg.getObjValAs? String k).toOption.get!
+  Lean.logInfo <|
+    m!"Checked using live.lean-lang.org\n" ++
+    m!"Latest Mathlib with Lean v{Lean.versionString}\n\n" ++
+    m!"Lean version: {Lean.versionString}\n" ++
+    m!"Lean git hash: {Lean.githash}\n\n" ++
+    m!"Mathlib version: {get "inputRev"}\n" ++
+    m!"Mathlib git hash: {get "rev"}"
+```
+
 ### Rocq
 
 This is the Python script used to extract the Rocq version string:
